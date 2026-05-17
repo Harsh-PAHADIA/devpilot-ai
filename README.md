@@ -1,7 +1,7 @@
 <div align="center">
   <br />
   <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/sparkles.svg" width="60" alt="DevPilot AI Logo" />
-  <h1>🚀 DevPilot AI</h1>
+  <h1>DevPilot AI</h1>
   <p>
     <strong>Enterprise AI Engineering Platform & Startup Architect Copilot</strong>
   </p>
@@ -20,7 +20,7 @@
 
 <hr />
 
-## ✨ Overview
+## Overview
 
 **DevPilot AI** is a state-of-the-art SaaS platform designed for engineering teams and startup founders. It acts as your AI Architect Copilot, instantly transforming raw software ideas into highly structured engineering plans, complete with tech stacks, monetization strategies, and actionable roadmaps.
 
@@ -28,33 +28,33 @@ Built with a stunning **dark glassmorphism UI**, the dashboard provides a centra
 
 ---
 
-## 🎯 Key Features
+## Key Features
 
-- **🧠 AI Requirement Analyzer**: Powered by Google's latest **Gemini 2.5 Flash** model. Describe your software concept, and instantly receive a comprehensive project breakdown.
-- **🎨 Premium UI/UX**: Built with Tailwind CSS, featuring advanced glassmorphism, glowing micro-interactions, responsive grid collapsing, and animated blob lighting.
-- **📊 Advanced Analytics Dashboard**: Real-time `recharts` integration showing Model Throughput, Inference Budget, and Aggregate API Usage over time.
-- **💾 Local Edge Persistence**: Automatically saves generated AI architectures and project history to local storage without requiring complex external database provisioning.
-- **📄 Native PDF Export**: One-click professional PDF exports of your structured AI reports to share with stakeholders.
-- **📝 Markdown Support**: Fully rendered markdown responses with typography hierarchies and syntax highlighting.
-- **📱 Mobile-First Design**: Seamless responsive layouts with a sticky bottom navigation bar tailored for mobile browsers.
+- AI Requirement Analyzer: Powered by Google's latest Gemini 2.5 Flash model. Describe your software concept, and instantly receive a comprehensive project breakdown.
+- Premium UI/UX: Built with Tailwind CSS, featuring advanced glassmorphism, glowing micro-interactions, responsive grid collapsing, and animated blob lighting.
+- Advanced Analytics Dashboard: Real-time recharts integration showing Model Throughput, Inference Budget, and Aggregate API Usage over time.
+- Local Edge Persistence: Automatically saves generated AI architectures and project history to local storage without requiring complex external database provisioning.
+- Native PDF Export: One-click professional PDF exports of your structured AI reports to share with stakeholders.
+- Markdown Support: Fully rendered markdown responses with typography hierarchies and syntax highlighting.
+- Mobile-First Design: Seamless responsive layouts with a sticky bottom navigation bar tailored for mobile browsers.
 
 ---
 
-## 📸 Platform Previews
+## Platform Previews
 
-> *(Placeholders for your stunning dashboard screenshots)*
+> *Actual snapshots of the platform in development.*
 
 | AI Architect Copilot | Analytics Dashboard |
 |:---:|:---:|
-| `<img src="https://via.placeholder.com/600x350/020617/38bdf8?text=Requirement+Analyzer+Bento+Grid" alt="Analyzer" />` | `<img src="https://via.placeholder.com/600x350/020617/38bdf8?text=Interactive+Recharts+Dashboard" alt="Dashboard" />` |
+| `<img src="public/screenshots/analyzer.png" alt="Analyzer" />` | `<img src="public/screenshots/dashboard.png" alt="Dashboard" />` |
 
 | Model Registry | Activity Audit Logs |
 |:---:|:---:|
-| `<img src="https://via.placeholder.com/600x350/020617/38bdf8?text=Model+Throughput+Charts" alt="Models" />` | `<img src="https://via.placeholder.com/600x350/020617/38bdf8?text=System+Event+Timeline" alt="Activity" />` |
+| `<img src="public/screenshots/models.png" alt="Models" />` | `<img src="public/screenshots/activity.png" alt="Activity" />` |
 
 ---
 
-## 🏗️ Architecture & Stack
+## Architecture & Stack
 
 DevPilot AI is engineered for scalability and performance, utilizing the latest stable web technologies:
 
@@ -68,7 +68,7 @@ DevPilot AI is engineered for scalability and performance, utilizing the latest 
 
 ---
 
-## 📁 Folder Structure
+## Folder Structure
 
 ```text
 devpilot-ai/
@@ -95,7 +95,7 @@ devpilot-ai/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -140,7 +140,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser. The applica
 
 ---
 
-## ☁️ Deployment to Vercel
+## Deployment to Vercel
 
 DevPilot AI is hyper-optimized for deployment on Vercel.
 
@@ -154,7 +154,7 @@ Vercel will automatically detect the Next.js framework, build your application, 
 
 ---
 
-## 🗺️ Future Roadmap
+## Future Roadmap
 
 - [ ] **Database Migration**: Swap the `localStorage` implementation for a scalable Postgres database using Prisma or Supabase.
 - [ ] **Authentication**: Integrate Clerk or NextAuth for multi-tenant team workspaces and RBAC (Role-Based Access Control).
@@ -163,7 +163,7 @@ Vercel will automatically detect the Next.js framework, build your application, 
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions, issues, and feature requests are always welcome! 
 Feel free to check the [issues page](https://github.com/harsh-pahadia/devpilot-ai/issues) if you want to contribute.
@@ -176,7 +176,7 @@ Feel free to check the [issues page](https://github.com/harsh-pahadia/devpilot-a
 
 ---
 
-## 📄 License
+## License
 
 Distributed under the MIT License. See `LICENSE` for more information.
 
